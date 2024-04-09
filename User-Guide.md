@@ -4,6 +4,8 @@ First, write a book! Craft a `Book and Quill` and write your desired text.
 At any point after your books actual content, create a line containing `book2map` or `b2m`. Create a new line by hitting "Enter".  
 From now on, every line will be treated as input for Book2Map.  
 Simply enter your desired option and end the line by hitting "Enter".  
+Finally, hold the book in your hand and run the following command: `/b2m generate`.  
+Place the resulting map/bundle into an item frame or a wall of item frames.  
   
 A full list of all implemented options can be found [here](https://github.com/JongWasTaken/book2map/wiki/Options).  
   

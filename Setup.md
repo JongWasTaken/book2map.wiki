@@ -1,7 +1,18 @@
-This page will explain how to setup textures for the `background-texture` effect.  
+This page lists important information for Minecraft server owners.  
+All configuration directories will be created automatically on first launch.  
   
+## Regarding Fonts
+Book2Map can use both installed system fonts and owner-added fonts. The server owner needs to install any wanted fonts themselves.  
+I recommend at least installing [Monocraft](https://github.com/IdreesInc/Monocraft/releases/latest), which is a font mimicking the font used by the Minecraft client:
+- Download `Monocraft.ttf` from the above link.
+- Move it to `config/book2map/fonts`.
+- That's it!
+  
+**Any font can be installed this way, though you should make sure that all fonts are monospaced and in the TTF file format!**  
+**Non-monospaced fonts are NOT supported!**
+
+## Setting up `background-texture` effect
 Textures are expected to be PNG files, stored in `config/book2map/textures/`.  
-These directories will be created automatically upon first launch, but will be empty.  
   
 As the server owner, it is your job to put the actual texture files there.  
 However, there are no limits on _what exactly_ you put in that directory.  

@@ -1,1 +1,40 @@
-Unfinished. Use in-game commands for now.
+## Creating a map from a book
+First, write a book! Craft a `Book and Quill` and write your desired text.
+  
+At any point after your books actual content, create a line containing `book2map` or `b2m`. Create a new line by hitting "Enter".  
+From now on, every line will be treated as input for Book2Map.  
+Simply enter your desired option and end the line by hitting "Enter".  
+  
+A full list of all implemented options can be found [here](https://github.com/JongWasTaken/book2map/wiki/Options).  
+  
+To better illustrate this, here is the full content of a book:
+```
+YOUR
+ AD
+HERE
+book2map
+font:Monocraft
+size:90
+width:4
+height:4
+dither:0
+top:100
+left:136
+color:white
+e:background-random,black
+e:frame,yellow
+!e:circle,white,100,100,300,300,yes
+```  
+The above example can be copy-pasted as is into a book and quill!  
+Notice the exclamation point on the last line? It disables that line from being used!  
+You should be able to infer the general layout from this example.
+
+## Layering effects
+The order of effects is important! Book text gets parsed top-to-bottom.  
+This means that the order in which effects get applied to the resulting image is not fixed.  
+  
+Most importantly, by default, text gets applied **on top** of all effects.  
+  
+Should this not be desired, add the `book-content` effect to influence its placement.  
+For example, by default the `frame` effect will be below any text, which is usually undesired.  
+Simple add an `e:book-effect` in the line before your frame, and voilà!

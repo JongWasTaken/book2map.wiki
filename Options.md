@@ -116,6 +116,6 @@ A valid alias is `e`
 |Argument|Required?|Description|
 |-|-|-|
 |`effect`|yes|Name of the effect, see [Effects](https://github.com/JongWasTaken/book2map/wiki/Effects)|
-|Effect-specific arguments|N/A|All effects have their own arguments, see [Effects](https://github.com/JongWasTaken/book2map/wiki/Effects). Seperated with commas.|
+|Effect-specific arguments|N/A|All effects have their own arguments, see [Effects](https://github.com/JongWasTaken/book2map/wiki/Effects). Separated with commas.|
 #### Example
 `e:background-random,red`

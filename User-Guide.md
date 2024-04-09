@@ -39,4 +39,4 @@ Most importantly, by default, text gets applied **on top** of all effects.
   
 Should this not be desired, add the `book-content` effect to influence its placement.  
 For example, by default the `frame` effect will be below any text, which is usually undesired.  
-Simple add an `e:book-effect` in the line before your frame, and voilà!
+Simply add an `e:book-effect` in the line before your frame, and voilà!

@@ -82,5 +82,6 @@ This page lists all available effects and their respective arguments.
 |Argument|Required?|Description|
 |-|-|-|
 |`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
+|`thickness`|no|Thickness in pixels|
 #### Example
-`effect:frame,yellow`
+`effect:frame,yellow,4`

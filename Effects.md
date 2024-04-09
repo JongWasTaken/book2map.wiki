@@ -8,7 +8,8 @@ This page lists all available effects and their respective arguments.
 |[`circle`](#circle)|Draws a colored circle at the specified position.|
 |[`line`](#line)|Draws a colored line at the specified position.|
 |[`frame`](#frame)|Draws a colored border around the final image.|
-|[`book-content`](#book-content)|Placeholder for actual book content. Use this to change the final layering.|
+|[`book-content`](#book-content)|Placeholder for actual book content. Use this to change the final layering.|  
+
 Effect arguments are always separated with a comma, like this:
 `e:circle,0,0,100,100,white,yes`
 ## Background Effects

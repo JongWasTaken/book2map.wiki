@@ -8,6 +8,7 @@ This page lists all available effects and their respective arguments.
 |[`circle`](#circle)|Draws a colored circle at the specified position.|
 |[`line`](#line)|Draws a colored line at the specified position.|
 |[`frame`](#frame)|Draws a colored border around the final image.|
+|[`book-content`](#book-content)|Placeholder for actual book content. Use this to change the final layering.|
 
 ## Background Effects
 
@@ -85,3 +86,9 @@ This page lists all available effects and their respective arguments.
 |`thickness`|no|Thickness in pixels|
 #### Example
 `effect:frame,yellow,4`
+
+### `book-content`
+#### Arguments
+This effect has no arguments.
+#### Example
+`effect:book-content`

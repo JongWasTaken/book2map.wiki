@@ -15,7 +15,7 @@ This page lists all available effects and their respective arguments.
 #### Arguments
 |Argument|Required?|Description|
 |-|-|-|
-|`color`|yes|Name of color|
+|`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 #### Example
 `effect:background,red`
 
@@ -23,7 +23,7 @@ This page lists all available effects and their respective arguments.
 #### Arguments
 |Argument|Required?|Description|
 |-|-|-|
-|`color`|yes|Name of color|
+|`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 #### Example
 `effect:background-random,green`
 
@@ -42,7 +42,7 @@ This page lists all available effects and their respective arguments.
 #### Arguments
 |Argument|Required?|Description|
 |-|-|-|
-|`color`|yes|Name of color|
+|`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 |`x`|yes|X position in pixels|
 |`y`|yes|Y position in pixels|
 |`width`|yes|Width in pixels|
@@ -55,7 +55,7 @@ This page lists all available effects and their respective arguments.
 #### Arguments
 |Argument|Required?|Description|
 |-|-|-|
-|`color`|yes|Name of color|
+|`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 |`x`|yes|X position in pixels|
 |`y`|yes|Y position in pixels|
 |`width`|yes|Width in pixels|
@@ -68,7 +68,7 @@ This page lists all available effects and their respective arguments.
 #### Arguments
 |Argument|Required?|Description|
 |-|-|-|
-|`color`|yes|Name of color|
+|`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 |`x1`|yes|X starting position in pixels|
 |`y1`|yes|Y starting position in pixels|
 |`x2`|yes|X ending position in pixels|
@@ -81,6 +81,6 @@ This page lists all available effects and their respective arguments.
 #### Arguments
 |Argument|Required?|Description|
 |-|-|-|
-|`color`|yes|Name of color|
+|`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 #### Example
 `effect:frame,yellow`

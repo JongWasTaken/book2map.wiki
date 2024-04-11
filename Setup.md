@@ -3,13 +3,15 @@ All configuration directories will be created automatically on first launch.
   
 ## Regarding Fonts
 Book2Map can use both installed system fonts and owner-added fonts. The server owner needs to install any wanted fonts themselves.  
-I recommend at least installing [Monocraft](https://github.com/IdreesInc/Monocraft/releases/latest), which is a font mimicking the font used by the Minecraft client:
-- Download `Monocraft.ttf` from the above link.
+Starting with Version 1.0.3, Monocraft is bundled with Book2Map and will be used as the default font. It does not need to be installed manually anymore.  
+  
+To install a font:  
+- Download your desired monospaced TTF font.
 - Move it to `config/book2map/fonts`.
 - That's it!
   
 **Any font can be installed this way, though you should make sure that all fonts are monospaced and in the TTF file format!**  
-**Non-monospaced fonts are NOT supported and WILL look ugly!**
+**While non-monospaced fonts will load, they WILL look ugly!**
 
 ## Setting up `background-texture` effect
 Textures are expected to be PNG files, stored in `config/book2map/textures/`.  

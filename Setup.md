@@ -9,7 +9,7 @@ I recommend at least installing [Monocraft](https://github.com/IdreesInc/Monocra
 - That's it!
   
 **Any font can be installed this way, though you should make sure that all fonts are monospaced and in the TTF file format!**  
-**Non-monospaced fonts are NOT supported!**
+**Non-monospaced fonts are NOT supported and WILL look ugly!**
 
 ## Setting up `background-texture` effect
 Textures are expected to be PNG files, stored in `config/book2map/textures/`.  

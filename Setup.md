@@ -13,7 +13,7 @@ To install a font:
   
 **Any font can be installed this way, just make sure it is in the TTF file format!**  
 
-## Setting up `background-texture` effect
+## Setting up textures
 Textures are expected to be PNG files, stored in `config/book2map/textures/`.  
   
 As the server owner, it is your job to put the actual texture files there.  
@@ -22,5 +22,5 @@ My recommendation is to simply use vanilla resource-pack textures, but you could
   
 Assuming you want to use vanilla textures:
 - Get a copy of the vanilla resource-pack. This can be done by extracting it from the actual client game files, or by finding it on the internet.
-- Extract the contents of `assets/minecraft/textures/block` into `config/book2map/textures`.
+- Extract the contents of `assets/minecraft/textures/block` and `assets/minecraft/textures/item` into `config/book2map/textures`.
 - That's it!

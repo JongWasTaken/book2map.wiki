@@ -8,6 +8,7 @@ This page lists all available effects and their respective arguments.
 |[`circle`](#circle)|Draws a colored circle at the specified position.|
 |[`line`](#line)|Draws a colored line at the specified position.|
 |[`frame`](#frame)|Draws a colored border around the final image.|
+|[`texture`](#texture)|Draws a texture at the specified position.|
 |[`book-content`](#book-content)|Placeholder for actual book content. Use this to change the final layering.|  
 
 Effect arguments are always separated with a comma, like this:
@@ -88,6 +89,19 @@ Effect arguments are always separated with a comma, like this:
 |`thickness`|no|Thickness in pixels|
 #### Example
 `effect:frame,yellow,4`
+
+### `texture`
+> :warning: **Needs additional setup**: [Server owners should make sure to set this up correctly](https://github.com/JongWasTaken/book2map/wiki/setup)!  
+#### Arguments
+|Argument|Required?|Description|
+|-|-|-|
+|`filename`|yes|Name of PNG file|
+|`x`|yes|X position|
+|`y`|yes|Y position|
+|`width`|yes|Desired width of the texture|
+|`height`|yes|Desired height of the texture|
+#### Example
+`effect:texture,stone,50,50,32,32`
 
 ### `book-content`
 #### Arguments

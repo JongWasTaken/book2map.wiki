@@ -1,5 +1,10 @@
 ## Creating a map from a book
-First, write a book! Craft a `Book and Quill` and write your desired text.
+First, write a book! Craft a `Book and Quill` and write your desired text.  
+  
+[Book styling](https://wiki.vg/Text_formatting#Formatting_codes) is supported! However, vanilla clients will not let you create styled books, because they block use of the special styling character `§`.    
+To circumvent this issue, you can either install a client-side book-editor mod such as [Stendhal](https://modrinth.com/mod/stendhal), or, alternatively, substitute any `§` character with "@@".  
+Book2Map will replace all instances of `@@` with `§` during image generation.  
+This means that writing `@@6This is golden text.` will be converted to `§6This is golden text`, making that text golden indeed.  
   
 At any point after your books actual content, create a line containing `book2map` or `b2m`. Create a new line by hitting "Enter".  
 From now on, every line will be treated as input for Book2Map.  

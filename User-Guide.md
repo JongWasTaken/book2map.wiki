@@ -24,7 +24,7 @@ YOUR
  AD
 HERE
 book2map
-font:Monocraft
+font:Minecraft
 size:90
 width:4
 height:4

@@ -27,5 +27,5 @@ Literal color names get resolved based on this table:
 |`purple`|160, 32, 240|
 |`lightgray`|192, 192, 192|
   
-If a literal color is not in the table above, book2map will instead try to derive a color of the same name from Minecraft's internal chat colors.  
+If a literal color is not in the table above, book2map will instead try to derive a color of the same name from [Minecraft's internal chat colors](https://wiki.vg/Text_formatting#Styling).  
 In case this also fails, the color will simply be set to black.

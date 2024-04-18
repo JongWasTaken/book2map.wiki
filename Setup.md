@@ -3,16 +3,14 @@ All configuration directories will be created automatically on first launch.
   
 ## Regarding Fonts
 Book2Map can use both installed system fonts and owner-added fonts. The server owner needs to install any wanted fonts themselves.  
-Starting with Version 1.1, Monocraft is bundled with Book2Map and will be used as the default font. It does not need to be installed manually anymore.  
+Starting with Version 1.2, Minecraft-Font and Monocraft are bundled with Book2Map and will be used as the default fonts. They do not need to be installed manually anymore.  
 Non-monospaced fonts are now also supported.  
   
 To install a font:  
-- Download your desired TTF font.
+- Download your desired font in either the TTF or OTF format.
 - Move it to `config/book2map/fonts`.
 - That's it!
   
-**Any font can be installed this way, just make sure it is in the TTF file format!**  
-
 ## Setting up textures
 Textures are expected to be PNG files, stored in `config/book2map/textures/`.  
   

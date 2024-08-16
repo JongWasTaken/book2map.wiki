@@ -37,8 +37,12 @@ Effect arguments are always separated with a comma, like this:
 |Argument|Required?|Description|
 |-|-|-|
 |`filename`|yes|Name of PNG file|
+|`tile`|no|If enabled, will tile texture instead of stretching it|
+|`tileSizeMultiplier`|no|Size multiplier for each tile, e.g. a 32x32 texture with a tile size multiplier of 4 will be 128x128 per tile|
 #### Example
-`effect:background-texture,stone_bricks`
+`effect:background-texture,stone_bricks`  
+`effect:background-texture,stone,true,8`  
+`effect:background-texture,obsidian,true`  
 
 ## Shapes
 

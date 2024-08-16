@@ -1,16 +1,17 @@
 This page lists all available options.
 
-|Option|Description|
-|-|-|
-|[`font-name`](#font-name)|Font name|
-|[`font-size`](#font-size)|Font size|
-|[`text-color`](#text-color)|Text color|
-|[`top-offset`](#top-offset)|Offset from the top border in pixels|
-|[`left-offset`](#left-offset)|Offset from the left border in pixels|
-|[`width`](#width)|Final map width in blocks|
-|[`height`](#height)|Final map height in blocks|
-|[`dither`](#dither)|Should [dithering](https://en.wikipedia.org/wiki/Dither#Examples_2) be used?|
-|[`effect`](#effect)|Effect, see [Effects](https://github.com/JongWasTaken/book2map/wiki/Effects)|
+|Option|Description|Default|
+|-|-|-|
+|[`font-name`](#font-name)|Font name|Minecraft|
+|[`font-size`](#font-size)|Font size|20|
+|[`text-color`](#text-color)|Text color|white|
+|[`anti-aliasing`](#anti-aliasing)|Should font [anti-aliasing](https://en.wikipedia.org/wiki/Spatial_anti-aliasing#Examples) be used?|yes|
+|[`top-offset`](#top-offset)|Offset from the top border in pixels|10|
+|[`left-offset`](#left-offset)|Offset from the left border in pixels|8|
+|[`width`](#width)|Final map width in blocks|2|
+|[`height`](#height)|Final map height in blocks|2|
+|[`dither`](#dither)|Should [dithering](https://en.wikipedia.org/wiki/Dither#Examples_2) be used?|no|
+|[`effect`](#effect)|Effect, see [Effects](https://github.com/JongWasTaken/book2map/wiki/Effects)|N/A|
 
 ## Text-related
 
@@ -53,6 +54,16 @@ Valid aliases are `textcolor`, `font-color`, `fontcolor`, `color` and `c`
 |`color`|yes|[Color](https://github.com/JongWasTaken/book2map/wiki/Colors)|
 #### Example
 `c:green`
+
+### `anti-aliasing`
+#### Aliases
+Valid aliases are `antialiasing`, `aa` and `a`
+#### Arguments
+|Argument|Required?|Description|
+|-|-|-|
+|`aa`|yes|`yes` or `no`, `1` or `0` also works|
+#### Example
+`a:0`
 
 ## Geometry-related
 
